@@ -39,9 +39,26 @@ export const styles = StyleSheet.create({
   clearText: {
    fontSize: 12,
    color: "#828282",
-   
+
   },
   clearButton: {
  marginLeft: "auto",
   },
+
+  separator: {
+    width:"100%" ,
+    height: 1,
+    backgroundColor: "#EEF0F5",
+    marginVertical: 4
+  },
+  listContent: {
+    paddingTop: 24,
+    paddingBottom: 62
+  },
+  empty: {
+    fontSize: 14,
+    color: "#808080",
+    textAlign: "center"
+
+  }
 })
